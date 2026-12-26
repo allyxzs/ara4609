@@ -1,0 +1,10 @@
+name: ara4609
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Arduino & Microcontrollers Curator — arduino & microcontrollers curator with annotated selection, criteria, personal rankings and local recommendations (ARA 4609, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4609:
+    main: src/main.cr
